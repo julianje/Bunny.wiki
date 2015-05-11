@@ -19,6 +19,11 @@ The function is now ready to use with Bunny:
 
 Your function can take arguments, but they must have default values:
 
+    def MyFunction():
+        return 1
+    # Okay!
+    BehaviorModel = Participant(MyFunction)
+
     def MyFunction(ReturnValue = 1):
         return ReturnValue
     # Okay!
